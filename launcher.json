@@ -1,11 +1,9 @@
 ﻿{
-    "version":  "2.1.3",
-    "url":  "https://github.com/indominusvoids/Launcher/releases/download/v2.1.3/VoidFist.Launcher.exe",
-    "sha256":  "A0A5F0D53B1AEAA94AF2938CD2FED5F816467EE7B335DFCAF2437F283F7632EC",
-	"notes": [
-		"Opens reliably: The launcher no longer disappears after updating itself.",
-		"Clear error messages: If something goes wrong while starting, you'll see what happened instead of nothing.",
-		"Faster start: A slow connection no longer holds up the loading screen.",
-		"Already open? Opening the launcher again now brings it to the front."
+    "version":  "2.1.4",
+    "url":  "https://github.com/indominusvoids/Launcher/releases/download/v2.1.4/VoidFist.Launcher.exe",
+    "sha256":  "A3AC7B4044B722D55B2D23F6B44AE040937CBCF36F4E2F647D34871665E4862B",
+    "notes": [
+		"Sign-in fixed: New players can sign in and create accounts again.",
+		"More reliable start: Clear messages if anything goes wrong while opening."
 	  ]
 }
