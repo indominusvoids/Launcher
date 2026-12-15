@@ -1,11 +1,11 @@
-{
-    "version":  "2.1.2",
-    "url":  "https://github.com/indominusvoids/Launcher/releases/download/v2.1.2/VoidFist.Launcher.exe",
-    "sha256":  "49AB64B103FC37FB210F1D9602433826B154666D85EA7C2BDB26BC4ECC0131DA",
-     "notes": [
-	    "Testing status is live: The Playtester page now shows when the playtest has started.",
-	    "You're in: Approved testers see their progress complete once a build is ready.",
-	    "Report bugs from the launcher: The Report a bug button opens Discord with /bug report ready to paste.",
-	    "Games are detected properly: Installed games no longer ask you to install them again."
+﻿{
+    "version":  "2.1.3",
+    "url":  "https://github.com/indominusvoids/Launcher/releases/download/v2.1.3/VoidFist.Launcher.exe",
+    "sha256":  "A0A5F0D53B1AEAA94AF2938CD2FED5F816467EE7B335DFCAF2437F283F7632EC",
+	"notes": [
+		"Opens reliably: The launcher no longer disappears after updating itself.",
+		"Clear error messages: If something goes wrong while starting, you'll see what happened instead of nothing.",
+		"Faster start: A slow connection no longer holds up the loading screen.",
+		"Already open? Opening the launcher again now brings it to the front."
 	  ]
 }
