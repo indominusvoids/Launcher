@@ -1,0 +1,8 @@
+﻿{
+    "version":  "2.1.1",
+    "url":  "https://github.com/indominusvoids/Launcher/releases/download/v2.1.1/VoidFist.Launcher.exe",
+    "sha256":  "D81E404A66A346925FB045B0062805B6B568160529602AA2D83C0698EB58B9AC",
+	"notes": [
+	  "Games are detected properly: Installed games no longer ask you to install them again."
+	]
+}
