@@ -1,9 +1,13 @@
 ﻿{
-    "version":  "2.1.4",
-    "url":  "https://github.com/indominusvoids/Launcher/releases/download/v2.1.4/VoidFist.Launcher.exe",
-    "sha256":  "A3AC7B4044B722D55B2D23F6B44AE040937CBCF36F4E2F647D34871665E4862B",
-    "notes": [
+    "version":  "2.3.0",
+    "url":  "https://github.com/indominusvoids/Launcher/releases/download/v2.3.0/VoidFist.Launcher.exe",
+    "sha256":  "E0183F102CF4AA00E390480AD3F90EF206C8DAE8C0F667632B7BED12FD67E4FD",
+	"notes": [
 		"Sign-in fixed: New players can sign in and create accounts again.",
-		"More reliable start: Clear messages if anything goes wrong while opening."
-	  ]
+		"Report bugs in seconds: Screenshot, logs and PC specs attached automatically.",
+		"Playtest sessions: Countdowns on Home and a notification when it starts.",
+		"Play together: See what friends are playing, form parties, and show your game in Discord.",
+		"Downloads that don't give up: Pause, resume, and automatic retry and repair.",
+		"Fair play for playtests: Playtest access updates instantly."
+	]
 }
